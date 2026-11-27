@@ -31,3 +31,5 @@ No secrets live in this repo: they come from OpenBao, through the External Secre
 ## License
 
 MIT - see `LICENSE`.
+
+Merge gate live test 2026-11-27: this line landed through the gate on its own.
