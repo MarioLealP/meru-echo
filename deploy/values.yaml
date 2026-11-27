@@ -7,8 +7,8 @@ name: echo
 owner: mario
 image:
   repository: zot.clockmost.com/meru/echo
-  digest: sha256:89ac13b17fe5a7a09d870e6123bfb59e02a1316c2737cd18ac3214b192c2a800
-  tag: "3545ca7df9f4"
+  digest: sha256:7502d1c43a8926cbcff2f12e2cb73845af1a87ec9cbfe738538f277ae0cdf8cc
+  tag: "b82d16db2e13"
 
 networkPolicy:
   enabled: true # only Caddy (from the node) gets in
